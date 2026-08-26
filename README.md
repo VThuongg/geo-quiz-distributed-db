@@ -49,22 +49,22 @@ geo-quiz-distributed-db/
 
 ```mermaid
 graph TD
-    subgraph Distributed Nodes (Các Node phân tán)
-        nodeAI[(Node AI: CSDLNC_AI)]
-        nodeTC[(Node Thủ công: CSDLNC_TC)]
-        nodeWEB[(Node Web: CSDLNC_WEB)]
+    subgraph nodes ["Distributed Nodes (Các Node phân tán)"]
+        nodeAI[("Node AI: CSDLNC_AI")]
+        nodeTC[("Node Thủ công: CSDLNC_TC")]
+        nodeWEB[("Node Web: CSDLNC_WEB")]
     end
 
-    subgraph Centralized DB (CSDL Trung tâm)
-        dbLinkAI[DB Link: CSDLNC_AI_LINK]
-        dbLinkTC[DB Link: CSDLNC_TC_LINK]
-        dbLinkWEB[DB Link: CSDLNC_WEB_LINK]
+    subgraph central ["Centralized DB (CSDL Trung tâm)"]
+        dbLinkAI["DB Link: CSDLNC_AI_LINK"]
+        dbLinkTC["DB Link: CSDLNC_TC_LINK"]
+        dbLinkWEB["DB Link: CSDLNC_WEB_LINK"]
         
-        MergeTask{ETL & Deduplication <br> Triggers & Sequences}
+        MergeTask{"ETL & Deduplication <br> Triggers & Sequences"}
         
-        tableQ[Bảng QUESTION <br> Lưu trữ tạm thời]
-        tableQC[(QUESTION_CORRECT <br> Câu hỏi hợp lệ)]
-        tableQI[(QUESTION_INCORRECT <br> Câu hỏi lỗi)]
+        tableQ["Bảng QUESTION <br> Lưu trữ tạm thời"]
+        tableQC[("QUESTION_CORRECT <br> Câu hỏi hợp lệ")]
+        tableQI[("QUESTION_INCORRECT <br> Câu hỏi lỗi")]
     end
 
     nodeAI -->|Linked| dbLinkAI
