@@ -1,0 +1,813 @@
+Ans_id,Question_id,NameAns,is_correct
+AS001,CH001,là cơ cấu dân số trẻ.,False
+AS002,CH001,đang biến đổi chậm theo hướng già hoá.,False
+AS003,CH001,đang biến đổi nhanh theo hướng già hoá.,True
+AS004,CH001,là cơ cấu dân số già.,False
+AS005,CH002,Đồng bằng sông Hồng.,True
+AS006,CH002,Đồng bằng sông Cửu Long.,False
+AS007,CH002,Duyên hải Nam Trung Bộ.,False
+AS008,CH002,Đông Nam Bộ.,False
+AS009,CH003,Đông Bắc.,False
+AS010,CH003,Tây Bắc.,False
+AS011,CH003,Bắc Trung Bộ.,False
+AS012,CH003,Tây Nguyên.,True
+AS013,CH004,quy mô dân số giảm.,False
+AS014,CH004,dân số có xu hướng già hoá.,False
+AS015,CH004,kết quả của chính sách dân số và kế hoạch hoá gia đình.,True
+AS016,CH004,tỉ lệ người trong độ tuổi sinh đẻ giảm.,False
+AS017,CH005,việc sử dụng lao động.,True
+AS018,CH005,mức gia tăng dân số.,False
+AS019,CH005,tốc độ đô thị hoá.,False
+AS020,CH005,quy mô dân số của đất nước.,False
+AS021,CH006,"Đông dân, có nhiều thành phân dân tộc.",False
+AS022,CH006,"Dân số tăng nhanh, cơ cấu dân số trẻ.",True
+AS023,CH006,Mật độ dân số trung bình toàn quốc tăng.,False
+AS024,CH006,Dân cư phân bố chựa hợp lí.,False
+AS025,CH007,mức gia tăng dân số.,False
+AS026,CH007,truyền thống sản xuất của các dân tộc.,False
+AS027,CH007,cơ cấu dân số.,False
+AS028,CH007,sử dụng lao động và khai thác tài nguyên.,True
+AS029,CH008,"Nguồn lao động dồi dào, tăng nhanh.",False
+AS030,CH008,Đội ngũ công nhân kĩ thuật lành nghề còn thiếu nhiều.,False
+AS031,CH008,Chất lượng lao động ngày càng được nâng lên.,False
+AS032,CH008,Lực lượng lao động có trình độ cao đông đảo.,True
+AS033,CH009,"trình độ chuyên môn, kĩ thuật chưa cao.",True
+AS034,CH009,thể lực chưa thật tốt.,False
+AS035,CH009,trình độ ngoại ngữ yếu.,False
+AS036,CH009,còn thiếu kĩ năng làm việc.,False
+AS037,CH010,"nguồn lao động chưa thật cần cù, chịu khó.",False
+AS038,CH010,tính sáng tạo của người lao động chưa thật cao.,False
+AS039,CH010,người lao động phần lớn còn thiếu kinh nghiệm.,False
+AS040,CH010,công tác đào tạo lao động chưa đáp ứng được nhu cầu xã hội.,True
+AS041,CH011,có chứng chỉ sơ cấp.,False
+AS042,CH011,trung cấp chuyên nghiệp.,False
+AS043,CH011,"cao đẳng, đại học, trên đại học.",False
+AS044,CH011,chưa qua đào tạo.,True
+AS045,CH012,Phân bố lại dân cư và nguồn lao động.,False
+AS046,CH012,"Thực hiện tốt chính sách dân số, sức khỏe sinh sản.",False
+AS047,CH012,"Phát triển kinh tế, chú ý thích đáng ngành dịch vụ.",True
+AS048,CH012,Đẩy mạnh xuất khẩu lao động.,False
+AS049,CH013,số người trong độ tuổi quy định có khả năng tham gia lao động lớn.,True
+AS050,CH013,số người đang làm việc trong các ngành kinh tế lớn.,False
+AS051,CH013,người trẻ chuẩn bị tham gia làm việc trong các ngành kinh tế lớn.,False
+AS052,CH013,số trẻ em chưa đến tuổi lao động lớn.,False
+AS053,CH014,kết quả của quá trình đô thị hoá.,False
+AS054,CH014,"kết quả của công nghiệp hoá, hiện đại hoá.",True
+AS055,CH014,có sự phân bố lại dân cư và lao động giữa các vùng trong cả nước.,False
+AS056,CH014,yêu cầu của hội nhập kinh tế quốc tế.,False
+AS057,CH015,"sản xuất nông nghiệp mang tính mùa vụ, hoạt động phi nông nghiệp còn hạn chế.",True
+AS058,CH015,tỉ lệ lao động qua đào tạo ở nông thôn thấp.,False
+AS059,CH015,lực lượng lao động tập trung quá đông ở khu vực nông thôn.,False
+AS060,CH015,đầu tư khoa học kĩ thuật làm tăng năng suất lao động.,False
+AS061,CH016,đẩy mạnh công tác đào tạo để nâng cao chất lượng nguồn lao động.,False
+AS062,CH016,phát triển các ngành công nghiệp và dịch vụ.,True
+AS063,CH016,phân bố lại lao động trong phạm vi cả nước.,False
+AS064,CH016,đẩy mạnh xuất khẩu lao động.,False
+AS065,CH017,đa dạng hoá các hoạt động kinh tế ở nông thôn.,True
+AS066,CH017,phân bố lại lao động trong phạm vi cả nước.,False
+AS067,CH017,xuất khẩu lao động.,False
+AS068,CH017,chuyển một số nhà máy từ thành thị về nông thôn.,False
+AS069,CH018,trình độ đô thị hoá thấp.,True
+AS070,CH018,tỉ lệ dân thành thị giảm.,False
+AS071,CH018,phân bố đô thị đều giữa các vùng.,False
+AS072,CH018,quá trình đô thị hoá diễn ra nhanh.,False
+AS073,CH019,cao.,False
+AS074,CH019,khá cao.,False
+AS075,CH019,trung bình.,False
+AS076,CH019,thấp.,True
+AS077,CH020,Số dân thành thị và tỉ lệ dân thành thị đều tăng.,True
+AS078,CH020,Số dân thành thị tăng nhưng tỉ lệ dân thành thị giảm.,False
+AS079,CH020,Số dân thành thị giảm nhưng tỉ lệ dân thành thị vẫn tăng.,False
+AS080,CH020,Số dân thành thị và tỉ lệ dân thành thị đều giảm.,False
+AS081,CH021,Đồng bằng sông Hồng.,False
+AS082,CH021,Đồng bằng sông Cửu Long.,False
+AS083,CH021,Trung du và miền núi Bắc Bộ.,True
+AS084,CH021,Bắc Trung Bộ.,False
+AS085,CH022,Đồng bằng sông Hồng.,False
+AS086,CH022,Đông Nam Bộ.,True
+AS087,CH022,Duyên hải Nam Trung Bộ.,False
+AS088,CH022,Đồng bằng sông Cửu Long.,False
+AS089,CH023,nông nghiệp hiện là ngành kinh tế phát triển nhất.,False
+AS090,CH023,điều kiện sống ở nông thôn cao hơn thành thị.,False
+AS091,CH023,quá trình đô thị hoá diễn ra chậm.,True
+AS092,CH023,có sự di dân từ thành thị về nông thôn.,False
+AS093,CH024,hạn chế dòng di dân từ nông thôn vào đô thị.,False
+AS094,CH024,ngăn chặn lối sống cư dân nông thôn nhích gần lối sống thành thị.,False
+AS095,CH024,giảm bớt tốc độ đô thị hoá.,False
+AS096,CH024,tiến hành đô thị hoá xuất phát từ công nghiệp hoá.,True
+AS097,CH025,Quy mô dân số phân theo thành thị và nông thôn.,False
+AS098,CH025,Tốc độ tăng trưởng số dân thành thị và nông thôn.,False
+AS099,CH025,Chuyển dịch cơ cấu dân số phân theo thành thị và nông thôn.,True
+AS100,CH025,Quy mô và cơ cấu dân số phânn theo thành thị và nông thôn.,False
+AS101,CH026,chỉ cần có tốc độ tăng trưởng GDP cao.,False
+AS102,CH026,chỉ cần có cơ cấu hợp lí giữa các ngành và các thành phần kinh tế.,False
+AS103,CH026,chỉ cần có cơ cấu hợp lí giữa các vùng lãnh thổ.,False
+AS104,CH026,"cần có nhịp độ phát triển cao; có cơ cấu hợp lí giữa các ngành, các thành phần kinh tế và các vùng lãnh thổ.",True
+AS105,CH027,Tăng về số lượng nhưng chậm chuyển biến về chất lượng sản phẩm.,False
+AS106,CH027,"Có giá thành sản phẩm hạ, cạnh tranh hiệu quả trên thị trường quốc tế.",True
+AS107,CH027,"Hiệu quả kinh tế còn thấp, sức cạnh tranh của nền kinh tế còn chưa cao.",False
+AS108,CH027,"Tốc độ chuyển dịch cơ cấu kinh tế còn chậm, chưa đảm bảo phát triển bền vững.",False
+AS109,CH028,Cả nước đã hình thành các vùng kinh tế trọng điểm.,False
+AS110,CH028,Các vùng chuyên canh trong nông nghiệp được hình thành.,False
+AS111,CH028,"Các khu công nghiệp tập trung, khu chế xuất có quy mô lớn ra đời.",False
+AS112,CH028,Các khu vực miền núi và cao nguyên trở thành các vùng kinh tế năng động.,True
+AS113,CH029,"Giảm tỉ trọng các sản phẩm cao cấp, có chất lượng và tăng khả năng cạnh tranh.",False
+AS114,CH029,"Tăng tỉ trọng công nghiệp khai thác, giảm tỉ trọng công nghiệp chế biến.",False
+AS115,CH029,"Tăng tỉ trọng công nghiệp chế biến, giảm tỉ trọng công nghiệp khai thác.",True
+AS116,CH029,Tăng tỉ trọng các loại sản phẩm chất lượng thấp không phù hợp với nhu cầu của thị trường.,False
+AS117,CH030,"nhiều loại hình dịch vụ mới ra đời như viễn thông, tư vấn đầu tư, chuyển giao công nghệ,...",True
+AS118,CH030,nước ta có điều kiện thuận lợi về vị trí địa lí và tài nguyên thiên nhiên.,False
+AS119,CH030,đã huy động được toàn bộ lực lượng lao động có tri thức cao của cả nước.,False
+AS120,CH030,tốc độ tăng trưởng của ngành công nghiệp trong nước suy giảm liên tục.,False
+AS121,CH031,kinh tế có vốn đầu tư nước ngoài.,True
+AS122,CH031,kinh tế Nhà nước.,False
+AS123,CH031,kinh tế tập thể.,False
+AS124,CH031,kinh tế tư nhân.,False
+AS125,CH032,kinh tế có vốn đầu tư nước ngoài.,False
+AS126,CH032,kinh tế Nhà nước.,True
+AS127,CH032,kinh tế ngoài Nhà nước,False
+AS128,CH032,kinh tế tư nhân.,False
+AS129,CH033,chiếm tỉ trọng cao nhất trong cơ cấu GDP.,False
+AS130,CH033,nắm các ngành và lĩnh vực kinh tế then chốt của quốc gia.,True
+AS131,CH033,chi phối hoạt động của tất cả các thành phần kinh tế khác.,False
+AS132,CH033,có số lượng doanh nghiệp thành lập mới hằng năm nhiều nhất trên cả nước.,False
+AS133,CH034,kinh tế Nhà nước.,False
+AS134,CH034,kinh tế tập thể.,False
+AS135,CH034,kinh tế tư nhân và kinh tế cá thể.,True
+AS136,CH034,kinh tế có vốn đầu tư nước ngoài.,False
+AS137,CH035,Đồng bằng s.Hồng.,False
+AS138,CH035,Trung du và miền núi BB.,False
+AS139,CH035,Đồng bằng s.Cửu Long.,False
+AS140,CH035,Đông Nam Bộ.,True
+AS141,CH036,Cơ cấu tổng sản phẩm trong nước phân theo khu vực kinh tế.,False
+AS142,CH036,Quy mô tổng sản phẩm trong nước phân theo khu vực kinh tế.,False
+AS143,CH036,Tốc độ tăng trưởng tổng sản phẩm trong nước phân theo khu vực kinh tế.,True
+AS144,CH036,Chuyển dịch cơ cấu tổng sản phẩm trong nước phân theo khu vực kinh tế.,False
+AS145,CH037,"đẩy mạnh thâm canh, tăng năng suất.",True
+AS146,CH037,mở rộng diện tích đất trồng cây lương thực.,False
+AS147,CH037,"đẩy mạnh khai hoang, phục hoá ở miền núi.",False
+AS148,CH037,kêu gọi đầu tư nước ngoài vào SXNN.,False
+AS149,CH038,tăng diện tích đất canh tác.,False
+AS150,CH038,tăng năng suất cây trồng.,True
+AS151,CH038,đẩy mạnh khai hoang phục hoá.,False
+AS152,CH038,tăng số lượng lao động trong ngành trồng lúa.,False
+AS153,CH039,có năng suất lúa cao hơn.,False
+AS154,CH039,có diện tích trồng cây lương thực lớn hơn.,True
+AS155,CH039,,False
+AS156,CH039,,False
+AS157,CH040,"cói, đay, mía, lạc, đậu tương.",True
+AS158,CH040,"mía, lạc, đậu tương, chè, thuốc lá…",False
+AS159,CH040,"mía, lạc, đậu tương, điều, hồ tiêu...",False
+AS160,CH040,"điều, hồ tiêu, dừa, dâu tằm, bông.",False
+AS161,CH041,"địa hình, đất đai phù hợp.",True
+AS162,CH041,cơ sở hạ tầng kĩ thuật hiện đại.,False
+AS163,CH041,"nguồn lao động dồi dào, kĩ thuật cao.",False
+AS164,CH041,"thị trường tiêu thụ lớn, ổn định.",False
+AS165,CH042,Đông Nam Bộ và Tây Nguyên.,False
+AS166,CH042,Đồng bằng sông Cửu Long và Đông Nam Bộ.,True
+AS167,CH042,Tây Nguyên và Đồng bằng sông Hồng.,False
+AS168,CH042,Đồng bằng sông Cửu Long và Đồng bằng sông Hồng.,False
+AS169,CH043,"thị trường được mở rộng, công nghiệp chế biến dần hoàn thiện.",True
+AS170,CH043,các khâu trồng và chăm sóc cây công nghiệp đều được tự động hoá.,False
+AS171,CH043,Nhà nước đã bao tiêu toàn bộ sản phẩm từ cây công nghiệp.,False
+AS172,CH043,sản phẩm không bị cạnh tranh trên thị trường quốc tế.,False
+AS173,CH044,chế độ thuỷ văn.,False
+AS174,CH044,điều kiện khí hậu.,False
+AS175,CH044,địa hình đáy biển.,False
+AS176,CH044,nguồn lợi thuỷ sản.,True
+AS177,CH045,Cà Mau – Kiên Giang.,True
+AS178,CH045,Hải Phòng – Nam Định.,False
+AS179,CH045,Thái Bình – Thanh Hoá.,False
+AS180,CH045,Quảng Ngãi – Bình Định.,False
+AS181,CH046,"Nhân dân ta có kinh nghiệm, truyền thống đánh bắt và nuôi trồng thuỷ sản.",False
+AS182,CH046,"Phương tiện tàu thuyền, ngư cụ vẫn còn lạc hậu, hạn chế đánh bắt xa bờ.",False
+AS183,CH046,Các dịch vụ thuỷ sản ngày càng phát triển.,False
+AS184,CH046,Chưa hình thành các cở sở chế biến thuỷ sản.,True
+AS185,CH047,Đồng bằng sông Hồng.,False
+AS186,CH047,BắcTrung Bộ.,False
+AS187,CH047,Đồng bằng sông Cửu Long.,True
+AS188,CH047,Duyên hải Nam Trung Bộ.,False
+AS189,CH048,"Phương tiện tàu thuyền, ngư cụ còn lạc hậu.",False
+AS190,CH048,Các dịch vụ thuỷ sản ngày càng phát triển.,True
+AS191,CH048,Chưa hình thành các cơ sở chế biến thuỷ sản.,False
+AS192,CH048,Các mặt hàng thủy sản chưa được chấp nhận ở thị trường Hoa Kì.,False
+AS193,CH049,,False
+AS194,CH049,,True
+AS195,CH049,nhu cầu ngày càng tăng của thị trường.,False
+AS196,CH049,nhu cầu ngày càng tăng của thị trường quốc tế.,False
+AS197,CH050,"các hiện tượng cực đoan của thời tiết, khí hậu.",False
+AS198,CH050,hệ thống các cảng cá chưa đủ đáp ứng yêu cầu.,False
+AS199,CH050,chất lượng môi trường ở một số vùng ven biển.,False
+AS200,CH050,nhu cầu đa dạng của thị trường trong nước và quốc tế.,True
+AS201,CH051,điều kiện khí hậu ổn định.,False
+AS202,CH051,nhiều ngư trường trọng điểm.,False
+AS203,CH051,"nhiều bãi triều, diện tích mặt nước lớn.",True
+AS204,CH051,"vùng biển rộng, thềm lục địa nông.",False
+AS205,CH052,"khai thác bừa bãi, quá mức.",True
+AS206,CH052,sự tàn phá của chiến tranh.,False
+AS207,CH052,nạn cháy rừng.,False
+AS208,CH052,"du canh, du cư.",False
+AS209,CH053,Đồng bằng sông Hồng.,False
+AS210,CH053,Bắc Trung Bộ.,False
+AS211,CH053,Duyên hải Nam Trung Bộ.,False
+AS212,CH053,Tây Nguyên.,True
+AS213,CH054,Quảng Bình.,True
+AS214,CH054,Bình Dương.,False
+AS215,CH054,Thái Bình.,False
+AS216,CH054,Vĩnh Phúc.,False
+AS217,CH055,Cơ cấu số lượng lợn và sản lượng thịt lợn.,False
+AS218,CH055,Quy mô và cơ cấu số lượng lợn và sản lượng thịt lợn.,False
+AS219,CH055,Quy mô số lượng lợn và sản lượng thịt lợn.,False
+AS220,CH055,Sự thay đổi cơ cấu số lượng lợn và sản lượng thịt lợn.,True
+AS221,CH056,Nguồn nguyên liệu nhập rất đa dạng.,False
+AS222,CH056,"Nguồn lao động đông đảo, giá rẻ.",True
+AS223,CH056,Nguồn vốn đầu tư đồi dào.,False
+AS224,CH056,Thị trường tiêu thụ lớn từ Lào và Campuchia.,False
+AS225,CH057,đang nổi lên một số ngành công nghiệp trọng điểm.,True
+AS226,CH057,đang ưu tiên cho các ngành công nghiệp truyền thống.,False
+AS227,CH057,đang tập trung phát triển các ngành công nghiệp nặng đòi hỏi nguồn vốn lớn.,False
+AS228,CH057,đang chú ý phát triển các ngành công nghiệp sử dụng nhiều lao động.,False
+AS229,CH058,Có thế mạnh lâu dài.,False
+AS230,CH058,Đem lại hiệu quả cao về kinh tế – xã hội.,False
+AS231,CH058,Có tác động mạnh mẽ đến việc phát triển của các ngành kinh tế khác.,False
+AS232,CH058,"Có tính truyền thống, không đòi hỏi về trình độ và sự khéo léo.",True
+AS233,CH059,"công nghiệp chế biến lương thực, thực phẩm.",True
+AS234,CH059,công nghiệp luyện kim.,False
+AS235,CH059,công nghiệp chế biến gỗ và lâm sản.,False
+AS236,CH059,công nghiệp sành sứ và thuỷ tinh.,False
+AS237,CH060,"Công nghiệp chế biến lương thực, thực phẩm.",False
+AS238,CH060,Công nghiệp cơ khí - điện tử.,False
+AS239,CH060,Công nghiệp vật liệu xây dựng.,False
+AS240,CH060,Công nghiệp chế biến gỗ và lâm sản.,True
+AS241,CH061,đường lối phát triển CN của Nhà nước.,False
+AS242,CH061,sự tác động của thị trường.,False
+AS243,CH061,theo xu hướng chung của toàn thế giới.,False
+AS244,CH061,tác động của các thiên tai trong thời gian gần đây.,True
+AS245,CH062,Đồng bằng sông Hồng.,False
+AS246,CH062,Đông Nam Bộ.,False
+AS247,CH062,ven biển miền Trung.,False
+AS248,CH062,vùng núi.,True
+AS249,CH063,"tránh tình trạng phát triển phiến diện, một chiều.",False
+AS250,CH063,hạn chế các rủi ro do thiên tai gây ra.,False
+AS251,CH063,giảm bớt nguồn vốn đầu tư cho công nghiệp.,False
+AS252,CH063,thích nghi với tình hình chung và hội nhập.,True
+AS253,CH064,Ưu tiên phát triển các ngành công nghiệp nặng.,True
+AS254,CH064,"Đầu tư theo chiều sâu, đổi mới trang thiết bị, công nghệ.",False
+AS255,CH064,Đẩy mạnh phát triển các ngành công nghiệp trọng điểm.,False
+AS256,CH064,Xây dựng cơ cấu ngành tương đối linh hoạt.,False
+AS257,CH065,tránh gây mất đất sản xuất nông nghiệp.,False
+AS258,CH065,tránh gây ô nhiễm môi trường.,True
+AS259,CH065,giảm tình trạng chênh lệch giàu nghèo.,False
+AS260,CH065,tránh làm mất đi các ngành công nghiệp truyền thống.,False
+AS261,CH066,ĐBSH và ĐBSCL.,False
+AS262,CH066,ĐNB và DHNTB.,False
+AS263,CH066,ĐBSH và ĐNB.,True
+AS264,CH066,BTB và DHNTB.,False
+AS265,CH067,thiếu tài nguyên khoáng sản.,False
+AS266,CH067,vị trí địa lí không thuận lợi.,False
+AS267,CH067,giao thông vận tải kém phát triển.,True
+AS268,CH067,nguồn lao động có trình độ thấp.,False
+AS269,CH068,mở rộng sự tham gia của các thành phần kinh tế.,True
+AS270,CH068,tập trung cho thành phần kinh tế Nhà nước.,False
+AS271,CH068,giảm tỉ trọng của khu vực ngoài Nhà nước.,False
+AS272,CH068,hạn chế thành phần kinh tế có vốn đầu tư nước ngoài.,False
+AS273,CH069,đa dạng hoá sản phẩm.,False
+AS274,CH069,phát huy mọi tiềm năng cho việc phát triển sản xuất.,True
+AS275,CH069,giảm bớt sự phụ thuộc vào kinh tế Nhà nước.,False
+AS276,CH069,hạn chế ô nhiễm môi trường.,False
+AS277,CH070,thuỷ điện và nhiệt điện.,False
+AS278,CH070,khai thác than và sản xuất điện.,False
+AS279,CH070,,False
+AS280,CH070,,True
+AS281,CH071,ngành này có nhiều lợi thế.,True
+AS282,CH071,"sử dụng ít lao động, không đòi hỏi quá cao về trình độ.",False
+AS283,CH071,thu hút được nhiều nguồn vốn đầu tư từ nước ngoài.,False
+AS284,CH071,"trình độ công nghệ sản xuất cao, không gây ô nhiễm môi trường.",False
+AS285,CH072,Đồng bằng sông Hồng.,False
+AS286,CH072,Quảng Ninh.,True
+AS287,CH072,Đồng bằng sông Cửu Long.,False
+AS288,CH072,Tây Nguyên.,False
+AS289,CH073,Quảng Ninh.,False
+AS290,CH073,Đồng bằng sông Hồng.,True
+AS291,CH073,Tây Bắc.,False
+AS292,CH073,Đồng bằng sông Cửu Long.,False
+AS293,CH074,Quảng Ninh.,False
+AS294,CH074,Đồng bằng sông Hồng.,False
+AS295,CH074,Tây Bắc.,False
+AS296,CH074,Đồng bằng sông Cửu Long.,True
+AS297,CH075,xuất khẩu thu ngoại tệ.,False
+AS298,CH075,làm nhiên liệu cho nhà máy nhiệt điện.,False
+AS299,CH075,"làm nguyên liệu cho công nghiệp hoá chất, luyện kim.",False
+AS300,CH075,làm chất đốt cho các hộ gia đình.,True
+AS301,CH076,Hồng Ngọc.,False
+AS302,CH076,Rạng Đông.,False
+AS303,CH076,Rồng.,False
+AS304,CH076,Bạch Hổ.,True
+AS305,CH077,dùng làm nhiên liệu cho các nhà máy nhiệt điện.,False
+AS306,CH077,dùng làm nguyên liệu cho các nhà máy lọc dầu.,False
+AS307,CH077,xuất khẩu thu ngoại tệ.,True
+AS308,CH077,dùng làm nguyên liệu cho công nghiệp hoá chất.,False
+AS309,CH078,làm nhiên liệu cho các nhà máy nhiệt điện.,True
+AS310,CH078,xuất khẩu để thu ngoại tệ.,False
+AS311,CH078,làm nguyên liệu để sản xuất phân đạm.,False
+AS312,CH078,tiêu dùng trong gia đình.,False
+AS313,CH079,sự suy giảm trữ lượng nước của các dòng sông.,False
+AS314,CH079,nhà máy nhiệt điện vận hành được quanh năm.,False
+AS315,CH079,đưa vào khai thác các nhà máy nhiệt điện công suất lớn.,True
+AS316,CH079,không xây dựng thêm các nhà máy thuỷ đỉện.,False
+AS317,CH080,"than, dầu khí, thuỷ năng.",True
+AS318,CH080,"sức gió, năng lượng Mặt Trời, than.",False
+AS319,CH080,"thuỷ triều, thuỷ năng, sức gió.",False
+AS320,CH080,"than, dầu khí, địa nhiệt.",False
+AS321,CH081,hệ thống sông Mê Công.,False
+AS322,CH081,hệ thống sông Hồng.,True
+AS323,CH081,hệ thống sông Đồng Nai.,False
+AS324,CH081,hệ thống sông Cả.,False
+AS325,CH082,sông ngòi nước ta ngắn và dốc.,False
+AS326,CH082,các sông lớn bắt nguồn từ bên ngoài lãnh thổ.,False
+AS327,CH082,lượng nước phân bố không đều trong năm.,True
+AS328,CH082,sông ngòi nhiều phù sa.,False
+AS329,CH083,than.,True
+AS330,CH083,dầu.,False
+AS331,CH083,khí tự nhiên.,False
+AS332,CH083,nhiên liệu sinh học.,False
+AS333,CH084,miền Nam không thiếu điện.,False
+AS334,CH084,gây ô nhiễm môi trường.,False
+AS335,CH084,vị trí xa vùng nhiên liệu.,True
+AS336,CH084,việc xây dựng đòi hỏi vốn lớn.,False
+AS337,CH085,đòi hỏi ít lao động.,False
+AS338,CH085,có giá trị sản xuất lớn.,False
+AS339,CH085,có công nghệ sản xuất hiện đại.,False
+AS340,CH085,có lợi thế lâu dài.,True
+AS341,CH086,phân bố chủ yếu ở thành thị.,False
+AS342,CH086,chỉ phân bố ở vùng đồng bằng.,False
+AS343,CH086,phân bố rộng rãi.,True
+AS344,CH086,cách xa vùng đông dân.,False
+AS345,CH087,Đồng bằng sông Hồng và ĐBSCL.,False
+AS346,CH087,Bắc Trung Bộ và DHNTB.,False
+AS347,CH087,"Trung du và miền núi Bắc Bộ, Tây Nguyên.",True
+AS348,CH087,Đông Nam Bộ và ĐBSCL.,False
+AS349,CH088,Cơ cấu sản lượng than sạch và dầu thô.,False
+AS350,CH088,Chuyển dịch cơ cấu sản lượng than sạch và dầu thô.,False
+AS351,CH088,đây là nơi có thị trường tiêu thụ lớn.,True
+AS352,CH088,đây là nơi có nhiều lao động có trình độ.,False
+AS353,CH089,Khu CN.,False
+AS354,CH089,Xí nghiệp CN.,True
+AS355,CH089,Điểm CN.,False
+AS356,CH089,Trung tâm CN.,False
+AS357,CH090,Có ranh giới địa lí xác định.,False
+AS358,CH090,Do Chính phủ quyết định thành lập.,False
+AS359,CH090,Không có dân cư sinh sống.,False
+AS360,CH090,Phân bố gần nguồn nguyên liệu.,True
+AS361,CH091,gắn liền với đô thị vừa và lớn.,False
+AS362,CH091,bao gồm nhiều tỉnh và thành phố.,False
+AS363,CH091,không có dân cư sinh sống.,True
+AS364,CH091,có nhiều ngành chuyên môn hoá.,False
+AS365,CH092,điểm CN.,False
+AS366,CH092,vùng CN.,False
+AS367,CH092,khu CN.,True
+AS368,CH092,trung tâm CN.,False
+AS369,CH093,tập trung ở miền Bắc.,False
+AS370,CH093,không đều theo lãnh thổ.,True
+AS371,CH093,tập trung ở vùng miền núi.,False
+AS372,CH093,đồng đều trên các vùng lãnh thổ.,False
+AS373,CH094,Nơi có vị trí thuận lợi.,False
+AS374,CH094,Nơi có tài nguyên khoáng sản dồi dào.,True
+AS375,CH094,Nơi có kết cấu hạ tầng tốt.,False
+AS376,CH094,Nơi có nguồn lao động đông đảo với chất lượng cao.,False
+AS377,CH095,Vinh.,False
+AS378,CH095,Quy Nhơn.,False
+AS379,CH095,Đà Nẵng.,True
+AS380,CH095,Nha Trang.,False
+AS381,CH096,gắn liền với đô thị vừa và lớn.,True
+AS382,CH096,hình thức tố chức lãnh thố ở trình độ cao nhất.,False
+AS383,CH096,không có dân cư sinh sống.,False
+AS384,CH096,"phân bố gần nguồn nguyên liệu, nhiên liệu.",False
+AS385,CH097,Tây Nguyên.,True
+AS386,CH097,TD-MNBB.,False
+AS387,CH097,Bắc Trung Bộ.,False
+AS388,CH097,DHNTB.,False
+AS389,CH098,vị trí địa lí của trung tâm công nghiệp.,False
+AS390,CH098,diện tích của trung tâm công nghiệp.,False
+AS391,CH098,giá trị sản xuất của trung tâm công nghiệp.,False
+AS392,CH098,vai trò của trung tâm công nghiệp.,True
+AS393,CH099,"Hà Nội, Hải Phòng, TP. Hồ Chí Minh.",False
+AS394,CH099,"Hà Nội, Hải Phòng, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ.",False
+AS395,CH099,"Hải Phòng, Đà Nẵng, Cần Thơ.",False
+AS396,CH099,"Hà Nội, TP. Hồ Chí Minh.",True
+AS397,CH100,Đà Nẵng.,True
+AS398,CH100,Thủ Dầu Một.,False
+AS399,CH100,Hải Phòng.,False
+AS400,CH100,Vũng Tàu.,False
+AS401,CH101,vị trí địa lí của TTCN.,False
+AS402,CH101,diện tích của TTCN.,False
+AS403,CH101,giá trị sản xuất của TTCN.,True
+AS404,CH101,vai trò của TTCN.,False
+AS405,CH102,trung tâm công nghiệp rất lớn.,False
+AS406,CH102,trung tâm công nghiệp lớn.,True
+AS407,CH102,trung tâm công nghiệp trung bình.,False
+AS408,CH102,trung tâm công nghiệp nhỏ.,False
+AS409,CH103,điểm CN.,False
+AS410,CH103,khu CN.,False
+AS411,CH103,trung tâm CN.,False
+AS412,CH103,vùng CN.,True
+AS413,CH104,đường sông.,False
+AS414,CH104,đường biển.,False
+AS415,CH104,đường hàng không.,True
+AS416,CH104,đường bộ (đường ô tô).,False
+AS417,CH105,"Hà Nội, TP. Hồ Chí Minh, Đà Nẵng.",False
+AS418,CH105,"Hà Nội, Đà Nẵng, TP. Hồ Chí Minh.",True
+AS419,CH105,"Đà Nẵng, Hà Nội, TP. Hồ Chí Minh.",False
+AS420,CH105,"TP. Hồ Chí Minh, Đà Nẵng, Hà Nội.",False
+AS421,CH106,quốc lộ 5.,False
+AS422,CH106,quốc lộ 6.,False
+AS423,CH106,quốc lộ 1.,True
+AS424,CH106,quốc lộ 2.,False
+AS425,CH107,quốc lộ 6.,False
+AS426,CH107,quốc lộ 5.,False
+AS427,CH107,đường Hồ Chí Minh.,True
+AS428,CH107,quốc lộ 2.,False
+AS429,CH108,Hà Nội - Hải Phòng.,False
+AS430,CH108,đường sắt Thống Nhất.,True
+AS431,CH108,Hà Nội - Thái Nguyên.,False
+AS432,CH108,Hà Nội - Lào Cai.,False
+AS433,CH109,Hà Nội - Hải Phòng.,False
+AS434,CH109,Lưu Xá - Kép - Uông Bí.,False
+AS435,CH109,Hà Nội - Thái Nguyên.,False
+AS436,CH109,Hà Nội - Lào Cai.,True
+AS437,CH110,Hà Nội.,False
+AS438,CH110,Hải Phòng.,False
+AS439,CH110,Đà Nẵng.,False
+AS440,CH110,Cần Thơ.,True
+AS441,CH111,Hà Nội.,True
+AS442,CH111,Hải Phòng.,False
+AS443,CH111,Đà Nẵng.,False
+AS444,CH111,TP. Hồ Chí Minh.,False
+AS445,CH112,Hệ thống đường bộ nước ta đã và đang hội nhập vào hệ thống đường bộ trong khu vực.,False
+AS446,CH112,Hệ thống đường sắt nước ta đã đạt được tiêu chuẩn đường sắt ASEAN.,True
+AS447,CH112,"Trong những năm qua, nhiều tuyển đường cao tốc đã được xây dựng và đưa vào vận hành.",False
+AS448,CH112,Phần lớn các tuyến đường sắt ở nước ta hiện nay có khổ đường nhỏ.,False
+AS449,CH113,Hệ thống đường bộ nước ta chưa hội nhập vào hệ thống đường bộ trong khu vực.,False
+AS450,CH113,Tất cả các thành phố trực thuộc Trung ương đều có hệ thống đường sắt.,False
+AS451,CH113,"Trong những năm qua, nhiều tuyến đường cao tốc đã được xây dựng và đưa vào vận hành.",True
+AS452,CH113,Tất cả các tuyến đường sắt ở nước ta đều có khổ đường nhỏ.,False
+AS453,CH114,"huy động được các nguồn vốn, tập trung đầu tư phát triển.",True
+AS454,CH114,nền kinh tế đang phát triển với tốc độ nhanh nên nhu cầu lớn.,False
+AS455,CH114,điều kiện tự nhiên thuận lợi để phát triển giao thông đường bộ.,False
+AS456,CH114,"dân số đông, tăng nhanh nên nhu cầu đi lại ngày càng tăng.",False
+AS457,CH115,Không có điều kiện thuận lợi để phát triển giao thông đường biển.,False
+AS458,CH115,Các tuyến đường biển ven bờ chủ yếu là theo hướng tây – đông.,False
+AS459,CH115,Có nhiều cảng biển và cụm cảng quan trọng.,True
+AS460,CH115,Tất cả các thành phố trực thuộc Trung ương đều có cảng biển nước sâu.,False
+AS461,CH116,huy động được các nguồn vốn lớn từ cả trong và ngoài nước.,False
+AS462,CH116,"có chiến lược phát triển táo bạo, nhanh chóng hiện đại hoá cơ sở vật chất.",True
+AS463,CH116,có đội ngũ lao động trình độ khoa học kĩ thuật cao.,False
+AS464,CH116,mở rộng thành phần kinh tế tham gia khai thác các chuyến bay trong nước và quốc tế.,False
+AS465,CH117,chỉ phát triển ở Đồng bằng sông Hồng.,False
+AS466,CH117,đã vận chuyến khí từ thềm lục địa vào đất liền.,True
+AS467,CH117,chỉ vận chuyên các loại xăng dầu thành phâm.,False
+AS468,CH117,chưa gắn với sự phát triển của ngành dầu khí.,False
+AS469,CH118,"Mạng lưới bưu chính còn chưa rộng khắp, chưa có mặt ở các xã vùng sâu, vùng xa.",False
+AS470,CH118,"Ngành viễn thông có tốc độ phát triển nhanh vượt bật, đón đầu được những thành tựu kĩ thuật hiện đại.",True
+AS471,CH118,Ngành viễn thông chủ yếu là sử dụng kĩ thuật analog lạc hậu.,False
+AS472,CH118,Mạng điện thoại cố định phát triển mạnh hơn mạng di động.,False
+AS473,CH119,"truyền tin tức một cách nhanh chóng, chính xác và kịp thời.",True
+AS474,CH119,thực hiện các mối giao lưu giữa các địa phương trong nước.,False
+AS475,CH119,"phát triển văn hoá, KT-XH vùng sâu, vùng xa.",False
+AS476,CH119,"nâng cao dân trí, đảm bảo an ninh quốc phòng.",False
+AS477,CH120,Mạng lưới viễn thông quốc tế chưa hội nhập với thế giới qua thông tin vệ tinh.,False
+AS478,CH120,Ngành viễn thông chưa đón đầu được nhựng thành tựu kĩ thuật hiện đại.,False
+AS479,CH120,Internet cùng với các mạng xã hội được người dân sử dụng rộng rãi.,True
+AS480,CH120,Chưa có các vệ tinh viễn thông địa tĩnh và hệ thống cáp quang.,False
+AS481,CH121,đời sống nhân dân đang dần được ổn định.,False
+AS482,CH121,KT-XH đang phát triển mạnh mẽ theo chiều rộng.,False
+AS483,CH121,"sự mở cửa, hội nhập và PT mạnh nền KT thị trường.",True
+AS484,CH121,"nhu cầu phát triển KT-XH vùng sâu, vùng xa.",False
+AS485,CH122,đã thu hút được sự tham gia của nhiều thành phần kinh tế.,True
+AS486,CH122,chưa có sự tham gia của các tập đoàn bán lẻ quốc tế lớn.,False
+AS487,CH122,phát triển chủ yếu dựa vào các doanh nghiệp Nhà nước.,False
+AS488,CH122,không có hệ thống siêu thị nào do người Việt quản lí.,False
+AS489,CH123,theo hướng chú trọng đến các nước XHCN cũ.,False
+AS490,CH123,"theo hướng đa phương hoá, đa dạng hoá.",True
+AS491,CH123,nhưng chưa có quan hệ với các nước Tây Âu.,False
+AS492,CH123,nhưng chưa có quan hệ với các nước Mĩ La tinh.,False
+AS493,CH124,điều kiện tự nhiên thuận lợi.,False
+AS494,CH124,mở rộng thị trường và đa dạng hoá sản phẩm.,True
+AS495,CH124,"nguồn lao động dồi dào, chất lượng cao.",False
+AS496,CH124,cơ sở vật chất - kĩ thuật tốt.,False
+AS497,CH125,"Dân số đông, nhu cầu tiêu dùng cao, trong khi sản xuất chưa phát triển.",False
+AS498,CH125,kinh tế nước ta phát triển chậm chưa đáp ứng nhu cầu trong nước.,False
+AS499,CH125,"sự phục hồi và phát triển của sản xuất và tiêu dùng, đáp ứng yêu cầu xuất khẩu.",True
+AS500,CH125,"phần lớn dân cư chỉ dùng hàng ngoại nhập, không dùng hàng trong nước.",False
+AS501,CH126,"dầu thô, khí đốt, điện.",False
+AS502,CH126,"xăng dầu thành phẩm, công nghệ phần mềm.",False
+AS503,CH126,"dầu thô, thuỷ sản, hàng may mặc.",True
+AS504,CH126,"khí đốt, lâm sản, thuỷ sản.",False
+AS505,CH127,"Tăng cường tuyên truyền, bảo vệ tài nguyên, môi trường du lịch.",False
+AS506,CH127,Tập trung tạo ra các sản phẩm thoả mãn nhu cầu của dân cư địa phương.,True
+AS507,CH127,,False
+AS508,CH127,Đẩy mạnh đào tạo nguồn nhân lực du lịch có chất lượng.,False
+AS509,CH128,Phát triển nhanh nhờ chính sách Đổi mới của Nhà nước.,True
+AS510,CH128,Số lượng khách quốc tế rất ổn định hằng năm.,False
+AS511,CH128,Doanh thu từ du lịch có xu hướng giảm.,False
+AS512,CH128,Số lượng khách nội địa không nhiều bằng số lượng khách quốc tế.,False
+AS513,CH129,mặc dù chưa có sân bay quốc tế.,False
+AS514,CH129,do được thiên nhiên ưu đãi và được đầu tư rất mạnh.,True
+AS515,CH129,vì có di sản văn hoá thế giới.,False
+AS516,CH129,vì là một di sản thiên nhiên thế giới.,False
+AS517,CH130,Quy mô và cơ cấu giá trị xuất nhập khẩu hàng hóa.,False
+AS518,CH130,Chuyển dịch cơ cấu giá trị xuất nhập khẩu hàng hóa.,False
+AS519,CH130,Tình hình tăng trưởng giá trị xuất nhập khẩu hàng hóa.,True
+AS520,CH130,Tốc độ tăng trưởng giá trị xuất nhập khẩu hàng hóa.,False
+AS521,CH131,Có diện tích rộng nhất so với các vùng khác trong cả nước.,False
+AS522,CH131,Có số dân đông nhất so với các vùng khác trong cả nước.,True
+AS523,CH131,Có sự phân hoá thành hai tiểu vùng.,False
+AS524,CH131,Tiếp giáp với Trung Quốc và Lào.,False
+AS525,CH132,có biên giới kéo dài với Trung Quốc và Lào.,True
+AS526,CH132,có tất cả các tỉnh giáp biển.,False
+AS527,CH132,nằm ở vị trí trung chuyển giữa miền Bắc và miền Nam.,False
+AS528,CH132,giáp Lào và Campuchia.,False
+AS529,CH133,mùa đông đến sớm và kết thúc muộn hơn.,True
+AS530,CH133,mùa đông đến muộn và kết thúc muộn hơn.,False
+AS531,CH133,mùa đông đến sớm và kết thúc sớm hơn.,False
+AS532,CH133,mùa đông đến muộn và kết thúc sớm hơn.,False
+AS533,CH134,vị trí địa lí và ảnh hưởng của dãy Hoàng Liên Sơn.,True
+AS534,CH134,các dãy núi hướng vòng cung đón gió.,False
+AS535,CH134,không giáp biển.,False
+AS536,CH134,địa hình núi cao là chủ yếu.,False
+AS537,CH135,có nhiều dãy núi cao hướng TB - ĐN.,False
+AS538,CH135,ảnh hưởng của vị trí và các dãy núi hướng vòng cung.,True
+AS539,CH135,có vị trí giáp biển và các đảo ven bờ nhiều.,False
+AS540,CH135,các đồng bằng đón gió.,False
+AS541,CH136,Có vùng biển không rộng nhưng kín gió.,False
+AS542,CH136,"Bờ biển khúc khuỷu, nhiều đảo ven bờ.",False
+AS543,CH136,Nhiều cảnh quan đẹp.,False
+AS544,CH136,Có mùa đông lạnh nhất cả nước.,True
+AS545,CH137,"triều cường, xâm nhập mặn.",False
+AS546,CH137,"rét đậm, rét hại.",True
+AS547,CH137,"cát bay, cát lấn.",False
+AS548,CH137,sóng thần.,False
+AS549,CH138,"Khai thác và chế biến lâm sản, trồng lúa.",False
+AS550,CH138,"Khai thác và chế biến dầu khí, thuỷ điện.",False
+AS551,CH138,"Khai thác và chế biến bôxit, thuỷ sản.",False
+AS552,CH138,"Khai thác và chế biến khoáng sản, thuỷ điện.",True
+AS553,CH139,than.,True
+AS554,CH139,dầu khí.,False
+AS555,CH139,vàng.,False
+AS556,CH139,bôxit.,False
+AS557,CH140,phục vụ cho nhu cầu đờỉ sống của nhân dân trong vùng.,False
+AS558,CH140,làm phụ gia cho công nghiệp hoá chất.,False
+AS559,CH140,phục vụ cho ngành luyện kim.,False
+AS560,CH140,làm nhiên liệu cho các nhà máy NĐ và XK.,True
+AS561,CH141,"khí hậu nhiệt đới, độ ẩm cao.",False
+AS562,CH141,khí hậu nhiệt đới có mùa đông lạnh.,True
+AS563,CH141,khí hậu có sự phân mùa.,False
+AS564,CH141,lượng mưa hằng năm lớn.,False
+AS565,CH142,cà phê.,False
+AS566,CH142,chè.,True
+AS567,CH142,cao su.,False
+AS568,CH142,hồ tiêu.,False
+AS569,CH143,đất feralit giàu dinh dưỡng.,False
+AS570,CH143,khí hậu nhiệt đới trên núi có mùa đông lạnh.,True
+AS571,CH143,địa hình đồi thấp.,False
+AS572,CH143,lượng mưa lớn.,False
+AS573,CH144,"có các khu vực địa hình thấp, kín gió.",True
+AS574,CH144,có mùa đông lạnh.,False
+AS575,CH144,địa hình cao nên nhiệt độ giảm.,False
+AS576,CH144,có hai mùa rõ rệt.,False
+AS577,CH145,"mít, xoài, vải.",False
+AS578,CH145,"mận, đào, lê.",True
+AS579,CH145,"nhãn, chôm chôm, bưởi.",False
+AS580,CH145,"cam, quýt, sầu riêng.",False
+AS581,CH146,có diện tích trồng hoa màu lớn.,True
+AS582,CH146,có nguồn lao động đông đảo.,False
+AS583,CH146,có thị trường tiêu thụ lớn.,False
+AS584,CH146,có khí hậu thuận lợi.,False
+AS585,CH147,Góp phần thúc đẩy nhanh sự phát triển kinh tế của vùng.,False
+AS586,CH147,"Nâng cao đời sống, thay đổi tập quán sản xuất.",False
+AS587,CH147,Bảo vệ an ninh quốc phòng vùng biên giới.,False
+AS588,CH147,Ngăn chặn được các thiên tai đến với vùng.,True
+AS589,CH148,"Khai thác và nuôi trồng thuỷ, hải sản.",False
+AS590,CH148,Khai thác dầu khí.,True
+AS591,CH148,Giao thông vận tải biển.,False
+AS592,CH148,Du lịch biển.,False
+AS593,CH149,diện tích lớn hơn.,False
+AS594,CH149,số dân ít hơn.,False
+AS595,CH149,kinh tế kém phát triển hơn.,False
+AS596,CH149,mùa đông ngắn hơn và đỡ lạnh hơn.,True
+AS597,CH150,Là vùng đông dân nhất nước ta.,False
+AS598,CH150,Có nguồn lao động dồi dào.,False
+AS599,CH150,Người lao động có kinh nghiệm và trình độ sản xuất.,False
+AS600,CH150,Phần lớn dân số sống ở thành thị.,True
+AS601,CH151,Sức ép lớn của dân số.,False
+AS602,CH151,Thiên tai còn nhiều.,False
+AS603,CH151,Tài nguyên thiên nhiên đang bị suy thoái.,False
+AS604,CH151,Cơ sở hạ tầng thấp nhất cả nước.,True
+AS605,CH152,bình quân đất canh tác trên đầu người giảm.,True
+AS606,CH152,độ màu mỡ của đất giảm.,False
+AS607,CH152,khí hậu ngày càng khắc nghiệt.,False
+AS608,CH152,chất lượng nguồn nước giảm.,False
+AS609,CH153,khí hậu nhiệt đới gió mùa độ ẩm cao.,False
+AS610,CH153,đất phù sa màu mỡ.,True
+AS611,CH153,vị trí thuận lợi.,False
+AS612,CH153,thị trường tiêu thụ lớn.,False
+AS613,CH154,nhập khẩu lương thực.,False
+AS614,CH154,"đẩy mạnh thâm canh, thay đổi cơ cấu mùa vụ.",True
+AS615,CH154,thu hút lực lượng lao động từ các vùng khác tới.,False
+AS616,CH154,nhập lương thực từ các vùng khác.,False
+AS617,CH155,khả năng mở rộng diện tích hết sức khó khăn.,True
+AS618,CH155,có nguồn lao động dồi dào.,False
+AS619,CH155,khí hậu thuận lợi.,False
+AS620,CH155,nhu cầu của thị trường tăng cao.,False
+AS621,CH156,Nguồn lao động có trình độ.,False
+AS622,CH156,Tập trung nhiều trung tâm CN và DV lớn.,False
+AS623,CH156,,False
+AS624,CH156,,True
+AS625,CH157,Cơ cấu kinh tế của vùng không còn phù hợp.,False
+AS626,CH157,Vùng có nhiều ĐK thuận lợi cho việc chuyển dịch.,False
+AS627,CH157,Thúc đẩy sự phát triển KT và giải quyết các vấn đề XH.,False
+AS628,CH157,Các vùng khác đã chuyển dịch xong.,True
+AS629,CH158,"giảm tỉ trọng của khu vực I, tăng tỉ trọng của khu vực II và III.",True
+AS630,CH158,"giảm tỉ trọng của khu vực II, tăng tỉ trọng của khu vực I và III.",False
+AS631,CH158,"giảm tỉ trọng của khu vực III, tăng tỉ trọng của khu vực I và II.",False
+AS632,CH158,"tăng tỉ trọng của khu vực I, giảm tỉ trọng của khu vực II và III.",False
+AS633,CH159,"giảm tỉ trọng cây công nghiệp; tăng tỉ trọng cây thực phẩm, cây lương thực.",False
+AS634,CH159,"giảm tỉ trọng cây lương thực; tăng tỉ trọng cây công nghiệp, cây thực phẩm, cây ăn quả.",True
+AS635,CH159,"tăng tỉ trọng cây lương thực, cây thực phẩm; giảm tỉ trọng cây công nghiệp, cây ăn quả.",False
+AS636,CH159,"tăng tỉ trọng cây lương thực, cây ăn quả.",False
+AS637,CH160,tập trung cho các ngành công nghiệp hiện đại.,False
+AS638,CH160,hình thành các ngành công nghiệp trọng điểm.,True
+AS639,CH160,,False
+AS640,CH160,,False
+AS641,CH161,"Sầm Sơn, Cửa Lò, Lăng Cô, Thiên cầm.",False
+AS642,CH161,"Sầm Sơn, Cửa Lò, Thiên Cầm, Lăng Cô.",False
+AS643,CH161,"Sầm Sơn, Lãng Cô, Cửa Lò, Thiên cầm.",False
+AS644,CH161,"Cửa Lò, Sầm Sơn, Lăng Cô, Thiên cầm.",False
+AS645,CH162,Cố đô Huế.,False
+AS646,CH162,Phong Nha - Kẻ Bảng.,False
+AS647,CH162,Nhã nhạc cung đình Huế.,False
+AS648,CH162,Di tích Mỹ Sơn.,True
+AS649,CH163,sắt.,True
+AS650,CH163,crôm.,False
+AS651,CH163,bôxit.,False
+AS652,CH163,dầu mỏ.,False
+AS653,CH164,lãnh thổ kéo dài hẹp ngang.,False
+AS654,CH164,"đồng bằng nhỏ hẹp, một bên là núi, một bên là biển.",False
+AS655,CH164,phát huy được thế mạnh của các khu vực và bảo vệ được tài nguyên.,False
+AS656,CH164,hạn chế được sự phân hoá giữa các khu vực.,True
+AS657,CH165,Đẩy mạnh khai thác rừng đặc dụng.,False
+AS658,CH165,trồng rừng ven biển.,False
+AS659,CH165,"khai thác thế mạnh của cả trung du, đồng bằng và biển.",True
+AS660,CH165,hình thành các vùng chuyên canh kết hợp với công nghiệp chế biến.,False
+AS661,CH166,tạo sự phân hoá giữa các vùng.,False
+AS662,CH166,tạo cơ cấu kinh tế chung và tạo thế liên hoàn giữa các vùng.,True
+AS663,CH166,tạo sự liên kết với các vùng khác.,False
+AS664,CH166,hình thành các đô thị mới ở vùng miền núi.,False
+AS665,CH167,rừng đặc dụng.,False
+AS666,CH167,rừng sản xuất.,False
+AS667,CH167,rừng phòng hộ.,True
+AS668,CH167,rừng đầu nguồn.,False
+AS669,CH168,có vùng núi ở phía tây.,False
+AS670,CH168,có vùng đồi trước núi.,True
+AS671,CH168,có dải đồng bằng kéo dài.,False
+AS672,CH168,có các bãi bồi ven sông.,False
+AS673,CH169,Thanh Hoá.,False
+AS674,CH169,Nghệ An.,True
+AS675,CH169,Hà Tĩnh.,False
+AS676,CH169,Quảng Bình.,False
+AS677,CH170,tạo ra sản phẩm mang tính hàng hoá.,True
+AS678,CH170,giải quyết được nhiều việc làm.,False
+AS679,CH170,phát huy được thế mạnh ở tất cả các tỉnh.,False
+AS680,CH170,tận dụng được thời gian rảnh rỗi.,False
+AS681,CH171,thiếu nguyên liệu.,False
+AS682,CH171,xa thị trường.,False
+AS683,CH171,thiếu lao động.,False
+AS684,CH171,thiếu kĩ thuật và vốn.,True
+AS685,CH172,Có nguồn nguyên liệu tại chỗ.,False
+AS686,CH172,Có cửa ngõ thông ra biển để mở rộng sự giao lưu với các nước.,False
+AS687,CH172,"Giáp với vùng Đồng bằng sông Hồng, có nguồn lao động và thị trường.",False
+AS688,CH172,Cơ cơ sở vật chất kĩ thuật tốt phục vụ cho công nghiệp.,True
+AS689,CH173,phát triển kinh tế khu vực phía tây.,False
+AS690,CH173,phân bố lại dân cư.,False
+AS691,CH173,mở rộng liên kết theo hướng đông – tây.,True
+AS692,CH173,hình thành mạng lưới đô thị mới.,False
+AS693,CH174,làm tăng khả năng vận chuyển của tuyến Bắc - Nam.,True
+AS694,CH174,làm tăng khả năng vận chuyển của tuyến Đông - Tây.,False
+AS695,CH174,mở rộng giao thương với nước bạn Lào.,False
+AS696,CH174,mở rộng giao thương với nước bạn Campuchia.,False
+AS697,CH175,"Hoàng Sa, Lý Sơn, Phú Quý, Trường Sa.",True
+AS698,CH175,"Hoàng Sa, Trường Sa, Côn Đảo, Lý Sơn.",False
+AS699,CH175,"Lý Sơn, Cồn Cỏ, Phú Quý, Côn Đảo.",False
+AS700,CH175,"Hoàng Sa, Trường Sa, Phú Quý, Phú Quốc.",False
+AS701,CH176,tất cả các tỉnh đều có biển.,True
+AS702,CH176,có các đồng bằng châu thổ rộng.,False
+AS703,CH176,vùng biển rộng và thềm lục địa sâu.,False
+AS704,CH176,vùng trung du trải dài.,False
+AS705,CH177,"Các đồng bằng của vùng nhỏ, hẹp do bị các nhánh núi ăn ngang ra biển chia cắt.",False
+AS706,CH177,"Tài nguyên khoáng sản phong phú, đặc biệt là các mỏ dầu khí ở thềm lục địa.",True
+AS707,CH177,Mang đặc điểm khí hậu của miền Đông Trường Sơn.,False
+AS708,CH177,"Các sông có lũ lên nhanh, mùa khô lại rất cạn.",False
+AS709,CH178,xây dựng các công trình thuỷ lợi.,True
+AS710,CH178,trồng rừng ven biển.,False
+AS711,CH178,tăng vụ.,False
+AS712,CH178,đổi mới giống.,False
+AS713,CH179,"có nhiều vũng, vịnh thuận lợi xây dựng các cảng nước sâu.",True
+AS714,CH179,vị trí tiếp giáp với Campuchia.,False
+AS715,CH179,do tiếp giáp với vùng Tây Nguyên rộng lớn.,False
+AS716,CH179,có quốc lộ 1 xuyên suốt các tỉnh.,False
+AS717,CH180,"có các ngư trường rộng, đặc biệt là hai ngư trường xa bờ.",True
+AS718,CH180,tất cả các tỉnh đều giáp biển.,False
+AS719,CH180,"bờ biển có các vũng vịnh, đầm phá.",False
+AS720,CH180,có các dòng biển gần bờ.,False
+AS721,CH181,"cơ khí, chế biến nông – lâm – thủy sản và sản xuất hàng tiêu dùng.",True
+AS722,CH181,"luyện kim, chế biến nông – lâm – thủy sản và sản xuất hàng tiêu dùng.",False
+AS723,CH181,"hoá chất, chế biến nông – lâm – thủy sản và sản xuất hàng tiêu dùng.",False
+AS724,CH181,"khai thác than, chế biến nông – lâm – thủy sản và sản xuất hàng tiêu dùng.",False
+AS725,CH182,sự đầu tư của Nhà nước.,False
+AS726,CH182,thu hút được sự đầu tư của nước ngoài.,True
+AS727,CH182,khai thác tốt nguồn lợi hải sản.,False
+AS728,CH182,khai thác dầu khí.,False
+AS729,CH183,giải quyết tốt vấn đề năng lượng.,True
+AS730,CH183,giải quyết vấn đề nước.,False
+AS731,CH183,bổ sung nguồn lao động.,False
+AS732,CH183,xây dựng cơ sở hạ tầng giao thông vận tải.,False
+AS733,CH184,"Đà Nẵng, Tuy Hoà, Nha Trang, Phan Thiết.",False
+AS734,CH184,"Quảng Ngãi, Quy Nhơn, Nha Trang.",False
+AS735,CH184,"Đà Nẵng, Quy Nhơn, Nha Trang, Phan Thiết.",True
+AS736,CH184,"Nha Trang, Phan Thiết, Phan Rang – Tháp Chàm.",False
+AS737,CH185,làm tăng vai trò trung chuyển của vùng.,False
+AS738,CH185,đẩy mạnh sự giao lưu giữa các tỉnh trong vùng với TP. Đà Nẵng.,False
+AS739,CH185,đẩy mạnh sự giao lưu giữa các tỉnh trong vùng với TP. Hồ Chí Minh.,False
+AS740,CH185,đẩy mạnh sự giao lưu giữa các tỉnh trong vùng với Tây Nguyên.,True
+AS741,CH186,góp phần nối Tây Nguyên với các cảng nước sâu.,False
+AS742,CH186,đẩy mạnh sự giao lưu với vùng Tây Nguyên.,False
+AS743,CH186,"đẩy mạnh sự giao lưu với khu vực Đông Bắc Thái Lan, Nam Lào.",False
+AS744,CH186,đẩy mạnh sự giao lưu giữa các tỉnh trong vùng với TP. Hồ Chí Minh.,True
+AS745,CH187,Kon Tum.,False
+AS746,CH187,Gia lai.,False
+AS747,CH187,Đắk Lắk.,False
+AS748,CH187,Đồng Nai.,True
+AS749,CH188,Kon Tum.,True
+AS750,CH188,Gia Lai.,False
+AS751,CH188,Đắk Nông.,False
+AS752,CH188,Lâm Đồng.,False
+AS753,CH189,không giáp biển.,True
+AS754,CH189,giáp với Campuchia.,False
+AS755,CH189,giáp với nhiều vùng.,False
+AS756,CH189,giáp Lào.,False
+AS757,CH190,có biên giới kéo dài với Lào và Campuchia.,True
+AS758,CH190,giáp với vùng Duyên hải Nam Trung Bộ.,False
+AS759,CH190,rất gần với TP. Hồ Chí Minh.,False
+AS760,CH190,có nhiều rừng núi.,False
+AS761,CH191,than bùn.,False
+AS762,CH191,bôxit.,True
+AS763,CH191,đá quý.,False
+AS764,CH191,sắt.,False
+AS765,CH192,"Chăm, Hoa.",False
+AS766,CH192,"Tày, Nùng.",False
+AS767,CH192,"Thái, Mông.",False
+AS768,CH192,"Bana, Êđê.",True
+AS769,CH193,thiếu nước vào mùa khô.,True
+AS770,CH193,"địa hình phân bậc, khó canh tác.",False
+AS771,CH193,"khí hậu phân hoá theo độ cao, hạn chế sản xuất hàng hoá.",False
+AS772,CH193,đất có tầng phong hoá sâu.,False
+AS773,CH194,"đất tơi xốp, tầng phong hoá sâu.",False
+AS774,CH194,sự phân mùa của khí hậu.,True
+AS775,CH194,độ dốc lớn.,False
+AS776,CH194,số giờ nắng nhiều.,False
+AS777,CH195,có đất badan tập trung thành vùng lớn.,True
+AS778,CH195,có hai mùa mưa khô rõ rệt.,False
+AS779,CH195,có nguồn nước ngầm phong phú.,False
+AS780,CH195,có độ ẩm quanh năm cao.,False
+AS781,CH196,"trên các cao nguyên thấp, kín gió.",True
+AS782,CH196,"trên các cao nguyên cao, nhiệt độ thấp.",False
+AS783,CH196,nhiều ở tất cả các tỉnh.,False
+AS784,CH196,ở những nơi có đất badan.,False
+AS785,CH197,có các cao nguyên cao.,True
+AS786,CH197,có đất feralit tập trung thành vùng.,False
+AS787,CH197,có mùa đông lạnh.,False
+AS788,CH197,có nhiệt độ quanh năm cao.,False
+AS789,CH198,quy hoạch lại các vùng chuyên canh.,False
+AS790,CH198,đa dạng hoá cơ cấu cây công nghiệp.,True
+AS791,CH198,Đẩy mạnh khâu chế biến sản phẩm.,False
+AS792,CH198,tìm thị trường xuất khẩu ổn định.,False
+AS793,CH199,không làm thu hẹp diện tích rừng.,True
+AS794,CH199,đầu tư các nhà máy chế biến.,False
+AS795,CH199,xây dựng mạng lưới giao thông.,False
+AS796,CH199,tăng cường hợp tác với nước ngoài.,False
+AS797,CH200,Mực nước ngầm hạ thấp.,False
+AS798,CH200,Mất nơi sinh sống của các loài động vật.,False
+AS799,CH200,Tăng độ mặn trong đất.,True
+AS800,CH200,Mất đi nguồn lợi gỗ quý.,False
+AS801,CH201,hạn chế du canh du cư.,False
+AS802,CH201,quy hoạch lại khu dân cư.,False
+AS803,CH201,"giao đất, giao rừng cho người dân.",True
+AS804,CH201,tăng cường xuất khẩu gỗ tròn.,False
+AS805,CH202,sông chảy qua các bậc cao nguyên xếp tầng.,True
+AS806,CH202,"sông dốc, tốc độ dòng chảy lớn.",False
+AS807,CH202,lưu lượng nước lớn.,False
+AS808,CH202,có nhiều hồ.,False
+AS809,CH203,phát triển thuỷ điện.,True
+AS810,CH203,"có các vũng, vịnh để xây dựng cảng.",False
+AS811,CH203,có một mùa đông lạnh.,False
+AS812,CH203,có các cao nguyên đất đỏ badan màu mỡ.,False

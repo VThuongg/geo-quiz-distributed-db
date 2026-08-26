@@ -1,0 +1,3 @@
+error_df,Nội dung lỗi,Cách xử lý
+ER1,Lỗi dữ liệu khác văn bản,"pattern = r""(cho\s?biểu\s?đồ\s?|biểu\s?đồ\s?\d+\.+\d*|bảng\s?số\s?liệu|dựa\s?vào\s?hình\s?\d*\.?\d*)""\nfiltered_questions = questions_df[questions_df[""Question""].str.contains(pattern, case=False, na=False)]"
+ER2,Câu trùng lặp,"duplicated_questions = questions_df[questions_df.duplicated(subset='Question', keep=False)]"
